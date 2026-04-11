@@ -37,23 +37,25 @@ Each image represents one character used when displaying hours or minutes.
 
 | Filename pattern | Content | Used for |
 |---|---|---|
-| `u0`–`u10` | Formal kanji numerals (大字 daiji) 零–拾 | Hour digits (color, Emery) |
-| `u0C`–`u10C` | Same, reduced palette | Hour digits (Basalt) |
-| `u0D`–`u10D` | Same, B&W | Hour digits (Aplite / Diorite) |
-| `l0`–`l10` | Standard kanji numerals 〇–十 | Minute digits (color, Emery) |
-| `l0D`–`l10D` | Same, B&W | Minute digits (all non-Emery) |
+| `u0`–`u10` | Formal kanji numerals (大字 daiji) 零–拾 | Hour digits — large color images (Emery) |
+| `u0C`–`u10C` | Same content, smaller color images | Hour digits — smaller screen, color (Basalt) |
+| `u0D`–`u10D` | Same content, smaller B&W images | Hour digits — smaller screen, B&W (Aplite / Diorite) |
+| `l0`–`l10` | Standard kanji numerals 〇–十 | Minute digits — large color images (Emery) |
+| `l0D`–`l10D` | Same content, smaller B&W images | Minute digits — smaller screen, B&W (all non-Emery) |
 | `ji.png` / `jiD.png` | 時 (o'clock) | Static label between hour and minute |
 | `han.png` / `hanD.png` | 半 (half-past) | Replaces minute section at :30 |
 
 > **Naming rule** — `u` = uppercase → formal kanji numerals **大字** (daiji: 零壱弐参…拾, used for hours); `l` = lowercase → standard kanji numerals (〇一二三…十, used for minutes).  
-> Suffix-less = full color (Emery); `C` = reduced color (Basalt); `D` = B&W (Aplite/Diorite).
+> No suffix = larger images, full color (Emery 180×180); `C` = smaller images, color (Basalt 144×168); `D` = smaller images, B&W (Aplite / Diorite).
 
 #### `resources/date/` — Date and weekday bitmaps
 
 | Filename pattern | Content | Used for |
 |---|---|---|
-| `su1`–`su10` / `su*D` | Small kanji numerals | Month digits |
-| `sl1`–`sl10` / `sl*D` | Small kanji numerals | Day digits |
+| `su1`–`su10` | Standard kanji numerals — larger color images | Month digits (Emery) |
+| `su*D` | Same content — smaller B&W images | Month digits (Aplite / Diorite / Basalt) |
+| `sl1`–`sl10` | Standard kanji numerals — larger color images | Day digits (Emery) |
+| `sl*D` | Same content — smaller B&W images | Day digits (Aplite / Diorite / Basalt) |
 | `getsu.png` 月 | Month label | Static separator after month number |
 | `nichi.png` 日 | Day label | Static separator after day number |
 | `ka.png` 火 | Tuesday | Weekday display |
@@ -246,23 +248,25 @@ JKWatchface は通常の数字を日本語の漢字に置き換えて現在時�
 
 | ファイル名パターン | 内容 | 用途 |
 |---|---|---|
-| `u0`〜`u10` | 大字（だいじ）零〜拾 | 時の桁（カラー・Emery） |
-| `u0C`〜`u10C` | 同上・減色版 | 時の桁（Basalt） |
-| `u0D`〜`u10D` | 同上・白黒版 | 時の桁（Aplite / Diorite） |
-| `l0`〜`l10` | 通常の漢数字 〇〜十 | 分の桁（カラー・Emery） |
-| `l0D`〜`l10D` | 同上・白黒版 | 分の桁（Emery 以外） |
+| `u0`〜`u10` | 大字（だいじ）零〜拾 — 大きめのカラー画像 | 時の桁（Emery） |
+| `u0C`〜`u10C` | 同内容・小さめのカラー画像 | 時の桁・小型スクリーン向けカラー（Basalt） |
+| `u0D`〜`u10D` | 同内容・小さめの白黒画像 | 時の桁・小型スクリーン向け白黒（Aplite / Diorite） |
+| `l0`〜`l10` | 通常の漢数字 〇〜十 — 大きめのカラー画像 | 分の桁（Emery） |
+| `l0D`〜`l10D` | 同内容・小さめの白黒画像 | 分の桁・小型スクリーン向け白黒（Emery 以外） |
 | `ji.png` / `jiD.png` | 時（o'clock） | 時と分の間の静的ラベル |
 | `han.png` / `hanD.png` | 半（half-past） | :30 のとき分の領域に表示 |
 
 > **命名規則** — `u` = 大文字 → **大字**（だいじ：零壱弐参…拾、時の表示に使用）、`l` = 小文字 → 通常の漢数字（〇一二三…十、分の表示に使用）  
-> サフィックスなし = フルカラー（Emery）、`C` = 減色（Basalt）、`D` = 白黒（Aplite/Diorite）
+> サフィックスなし = 大きめの画像・フルカラー（Emery 180×180）、`C` = 小さめの画像・カラー（Basalt 144×168）、`D` = 小さめの画像・白黒（Aplite / Diorite）
 
 #### `resources/date/` — 日付・曜日ビットマップ
 
 | ファイル名パターン | 内容 | 用途 |
 |---|---|---|
-| `su1`〜`su10` / `su*D` | 小さな漢数字 | 月の桁 |
-| `sl1`〜`sl10` / `sl*D` | 小さな漢数字 | 日の桁 |
+| `su1`〜`su10` | 通常の漢数字 — 大きめのカラー画像 | 月の桁（Emery） |
+| `su*D` | 同内容 — 小さめの白黒画像 | 月の桁（Aplite / Diorite / Basalt） |
+| `sl1`〜`sl10` | 通常の漢数字 — 大きめのカラー画像 | 日の桁（Emery） |
+| `sl*D` | 同内容 — 小さめの白黒画像 | 日の桁（Aplite / Diorite / Basalt） |
 | `getsu.png` 月 | 「月」ラベル | 月の数字の後ろに表示する静的区切り |
 | `nichi.png` 日 | 「日」ラベル | 日の数字の後ろに表示する静的区切り |
 | `ka.png` 火 | 火曜日 | 曜日表示 |
