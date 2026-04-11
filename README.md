@@ -37,15 +37,15 @@ Each image represents one character used when displaying hours or minutes.
 
 | Filename pattern | Content | Used for |
 |---|---|---|
-| `u0`–`u10` | Large kanji numerals 〇–十 | Hour digits (color, Emery) |
+| `u0`–`u10` | Formal kanji numerals (大字 daiji) 零–拾 | Hour digits (color, Emery) |
 | `u0C`–`u10C` | Same, reduced palette | Hour digits (Basalt) |
 | `u0D`–`u10D` | Same, B&W | Hour digits (Aplite / Diorite) |
-| `l0`–`l10` | Smaller kanji numerals | Minute digits (color, Emery) |
+| `l0`–`l10` | Standard kanji numerals 〇–十 | Minute digits (color, Emery) |
 | `l0D`–`l10D` | Same, B&W | Minute digits (all non-Emery) |
 | `ji.png` / `jiD.png` | 時 (o'clock) | Static label between hour and minute |
 | `han.png` / `hanD.png` | 半 (half-past) | Replaces minute section at :30 |
 
-> **Naming rule** — `u` = uppercase (large, hours), `l` = lowercase (small, minutes).  
+> **Naming rule** — `u` = uppercase → formal kanji numerals **大字** (daiji: 零壱弐参…拾, used for hours); `l` = lowercase → standard kanji numerals (〇一二三…十, used for minutes).  
 > Suffix-less = full color (Emery); `C` = reduced color (Basalt); `D` = B&W (Aplite/Diorite).
 
 #### `resources/date/` — Date and weekday bitmaps
@@ -246,15 +246,15 @@ JKWatchface は通常の数字を日本語の漢字に置き換えて現在時�
 
 | ファイル名パターン | 内容 | 用途 |
 |---|---|---|
-| `u0`〜`u10` | 大きな漢数字 〇〜十 | 時の桁（カラー・Emery） |
+| `u0`〜`u10` | 大字（だいじ）零〜拾 | 時の桁（カラー・Emery） |
 | `u0C`〜`u10C` | 同上・減色版 | 時の桁（Basalt） |
 | `u0D`〜`u10D` | 同上・白黒版 | 時の桁（Aplite / Diorite） |
-| `l0`〜`l10` | 小さな漢数字 | 分の桁（カラー・Emery） |
+| `l0`〜`l10` | 通常の漢数字 〇〜十 | 分の桁（カラー・Emery） |
 | `l0D`〜`l10D` | 同上・白黒版 | 分の桁（Emery 以外） |
 | `ji.png` / `jiD.png` | 時（o'clock） | 時と分の間の静的ラベル |
 | `han.png` / `hanD.png` | 半（half-past） | :30 のとき分の領域に表示 |
 
-> **命名規則** — `u` = 大文字（大きい・時用）、`l` = 小文字（小さい・分用）  
+> **命名規則** — `u` = 大文字 → **大字**（だいじ：零壱弐参…拾、時の表示に使用）、`l` = 小文字 → 通常の漢数字（〇一二三…十、分の表示に使用）  
 > サフィックスなし = フルカラー（Emery）、`C` = 減色（Basalt）、`D` = 白黒（Aplite/Diorite）
 
 #### `resources/date/` — 日付・曜日ビットマップ
